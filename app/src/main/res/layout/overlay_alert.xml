@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="340dp"
+    android:layout_height="wrap_content"
+    android:padding="6dp">
+
+    <!-- TATBİKAT BANDI -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:background="#D32F2F"/>
+
+    <TextView
+        android:id="@+id/tvTatbikat"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:text="T A T B İ K A T"
+        android:textStyle="bold"
+        android:textAllCaps="true"
+        android:gravity="center"
+        android:textSize="18sp"
+        android:textColor="#FFFFFFFF"/>
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_marginTop="50dp"
+        android:padding="14dp"
+        android:background="@drawable/bg_overlay_card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:elevation="18dp">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:text="DEPREM UYARISI"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/tvBody"
+            android:text="Marmara Denizi – İstanbul yakınlarında 6.2 büyüklüğünde."
+            android:layout_marginTop="8dp"
+            android:textSize="16sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/tvCountdown"
+            android:text="15s"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp"
+            android:textSize="18sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+</FrameLayout>
